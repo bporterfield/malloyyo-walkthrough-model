@@ -1,0 +1,10 @@
+source: orders is warehouse.table('public.orders') extend {
+  measure: order_count is count()
+  measure: total_amount is sum(amount)
+
+  view: by_region is {
+    group_by: region
+    aggregate: order_count, total_amount
+    order_by: region
+  }
+}

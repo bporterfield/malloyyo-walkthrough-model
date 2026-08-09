@@ -1,0 +1,13 @@
+{
+  "connections": {
+    "warehouse": {
+      "is": "postgres",
+      "host": { "env": "PG_HOST" },
+      "port": 5432,
+      "databaseName": { "env": "PG_DATABASE" },
+      "username": { "env": "PG_USER" },
+      "password": { "env": "PG_PASSWORD" },
+      "ssl": true
+    }
+  }
+}
